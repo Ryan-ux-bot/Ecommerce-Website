@@ -51,7 +51,7 @@ Suivez ces étapes pour exécuter le projet sur votre machine locale :
 Cloner le dépôt
 
 Bash
-git clone https://github.com/votre-nom-utilisateur/Ecommerce-Website.git
+git clone h[ttps://github.com/votre-nom-utilisateur/Ecommerce-Website](https://github.com/Ryan-ux-bot/Ecommerce-Website).git
 cd Ecommerce-Website
 Installer les dépendances
 
